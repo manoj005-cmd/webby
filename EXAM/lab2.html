@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<head>
+    
+    <title>Class Time Table</title>
+    <style>
+        table{
+            width: 100%;
+            border-collapse: collapse;
+            text-align: center;
+        }
+        th,td{
+            border:1px solid black;
+            padding:10px;
+        }
+        th{
+            background-color: antiquewhite;
+        }
+        h1{
+            color: yellow;
+            text-align: center;
+        }
+        tr:nth-child(odd){
+            background-color: beige;
+        }
+        tr:nth-child(even){
+            background-color: lightsalmon;
+        }
+        tfoot{
+            background-color: aqua;
+            padding: 10px;
+            font-weight: bold;
+        }
+        .elective{
+            background-color: aquamarine;
+        }
+        .lab{
+            background-color: lightslategray;
+        }
+    </style>
+    </head>
+    <body>
+        <h1>time table</h1>
+        <table>
+        <thead>
+                <tr>
+                    <th rowspan="2">DAY</th>
+                    <th colspan="5">Subject</th>
+                </tr>
+                <tr>
+                   <th>9:00-10:00</th>
+                   <th>10:00-11:00</th>
+                   <th>11:00-12:00</th>
+                   <th>1:00-2:00</th>
+                   <th>2:00-3:00</th>
+                </tr>
+        </thead>
+            <tbody>
+                <tr>
+                    <td>Monday</td>
+                    <td>English</td>
+                    <td>physics</td>
+                    <td class="lab" colspan="2">Chemistry lab</td>
+                    <td>Kannada</td>
+                </tr>
+                <tr>
+                    <td>Tuesday</td>
+                    <td>CN</td>
+                    <td class="elective" colspan="2">elective-AI</td>
+                    <td>Kannada</td>
+                    <td>physics</td>
+                </tr>
+                 <tr>
+                    <td>wednesday</td>
+                    <td>English</td>
+                    <td>physics</td>
+                    <td>Kannada</td>
+                     <td class="lab" colspan="2">CN lab</td>
+                </tr>
+                <tr>
+                    <td>THursday</td>
+                    <td>English</td>
+                    <td>physics</td>
+                    <td>Kannada</td>
+                    <td>FREE</td>
+                    <td>NSS</td>
+                </tr>
+                <tr>
+                    <td>Friday</td>
+                    <td class="elective" colspan="2">elective-CG</td>
+                    <td>CN</td>
+                    <td>Kannada</td>
+                    <td>physics</td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                <td colspan="6"  style="background-color:lightblue">note elective and lab are highlighted in different colour</td>
+                </tr>
+            </tfoot>
+        </table>
+    </body>
+    </html>
